@@ -137,3 +137,5 @@ docs/                      ABI, porting guide, test harness, benchmark results
 ## License
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2015 nf404 (the original `crypto-api`) and (c) 2026 Defense Exploration Holdings LLC (the Zig/WebAssembly port). The WebAssembly modules are built with Zig's standard library, which is MIT-licensed.
+
+[Defense Exploration Open Source](https://defense-exploration.com/open-source)
